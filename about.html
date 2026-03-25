@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About - Telco Churn Predictor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+        .container { max-width: 800px; margin: auto; background: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px; }
+        h1 { text-align: center; }
+        a { color: #4CAF50; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📈 About Telco Churn Predictor</h1>
+        <p>This web application predicts customer churn probability using a Random Forest model trained on Telco dataset (7043 samples).</p>
+        
+        <h3>Model Performance</h3>
+        <ul>
+            <li><strong>ROC-AUC:</strong> 0.84</li>
+            <li><strong>Key Features:</strong> Tenure, Contract, TotalCharges, MonthlyCharges</li>
+            <li><strong>Preprocessing:</strong> OneHotEncoder + StandardScaler pipeline</li>
+        </ul>
+        
+        <h3>Dataset Insights</h3>
+        <p>Month-to-month contracts and Electronic check payments have highest churn rates.</p>
+        
+        <p><a href="/">← Back to Predictor</a></p>
+    </div>
+</body>
+</html>
